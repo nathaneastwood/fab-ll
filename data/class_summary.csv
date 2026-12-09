@@ -1,6 +1,6 @@
 class,heroes_living_legend,heroes_active,heroes_not_yet_released,heroes_total,ll_points_living_legend_heroes,ll_points_leaderboard_heroes,ll_points_total
 Assassin,2,4,2,8,2067,919,2986
-Brute,1,4,2,7,1014,837,1851
+Brute,1,4,2,7,1014,897,1911
 Guardian,3,6,0,9,3801,1368,5169
 Illusionist,4,1,0,5,4250,29,4279
 Mechanologist,2,3,2,7,2017,392,2409
@@ -9,5 +9,5 @@ Ninja,3,2,0,5,3136,1035,4171
 Pirate,0,3,0,3,0,743,743
 Ranger,2,2,2,6,2312,154,2466
 Runeblade,5,3,0,8,5356,339,5695
-Warrior,1,5,0,6,1048,1882,2930
+Warrior,1,5,0,6,1048,1907,2955
 Wizard,4,1,0,5,4072,35,4107
