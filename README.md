@@ -19,7 +19,7 @@ The same numbers as the charts. The full data is in
 [`data/heroes.csv`](data/heroes.csv) (one row per hero).
 
 <!-- class-summary:start -->
-_Data as of 2026-12-16._
+_Data as of 2026-12-23._
 
 | Class | LL heroes | Active heroes | Not yet released | Total heroes | LL points (LL heroes) | LL points (active heroes) | Total LL points |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -32,7 +32,7 @@ _Data as of 2026-12-16._
 | Warrior | 1 | 5 | 0 | 6 | 1,048 | 1,922 | 2,970 |
 | Ranger | 2 | 2 | 2 | 6 | 2,312 | 154 | 2,466 |
 | Mechanologist | 2 | 3 | 2 | 7 | 2,017 | 392 | 2,409 |
-| Brute | 1 | 4 | 2 | 7 | 1,014 | 987 | 2,001 |
+| Brute | 1 | 4 | 2 | 7 | 1,014 | 1,002 | 2,016 |
 | Pirate | 0 | 3 | 0 | 3 | 0 | 753 | 753 |
 | Necromancer | 0 | 2 | 0 | 2 | 0 | 659 | 659 |
 <!-- class-summary:end -->
